@@ -1,6 +1,27 @@
 # Status
 
-Last updated: 2026-11-25
+Last updated: 2026-12-02
+
+## 2026-12-02 readiness reconciliation; human review required
+
+- Corrected the current work inventory, readiness summary, and remaining-book
+  range against the existing manifests: Butler Books 1–10 contain 477 candidates,
+  covering 6,266 Greek lines and 58,544 translation tokens. Earlier dated progress
+  entries retain their historical totals. This is a documentation correction,
+  not an increase in prepared or reviewed evidence.
+- Verified all 20 candidate/worklist file checksums and row counts. All 477
+  review rows have blank human-input fields, and all candidates and worklists
+  remain paper-facing ineligible. The next evidence step requires an actual
+  human to complete Book 1's 54 decisions, followed by import and adjudication
+  using the commands in `docs/database-pipeline.md`.
+- A bounded bibliography search did not establish Pope's publisher or link a
+  physical printing to Gutenberg's text. The [provider title page](https://www.gutenberg.org/files/6130/6130-h/6130-h.htm)
+  still supplies an edition year without a publisher; no registry claim changed.
+- Both bibliography receipts and both translation provenance validators pass;
+  the prepared-text selector selects two human-published texts, not reviewed
+  alignments. Tests: 64 passed, 56 subtests passed, one PostgreSQL integration
+  test skipped without a disposable database. No database writes, new queues,
+  translation generation, or human decisions were made.
 
 ## 2026-11-25 bibliography audit coverage
 
@@ -430,7 +451,7 @@ and prepared translation-body texts with front/back matter stripped are
 available behind local validation and selection gates. A provenance-complete,
 open-licensed, human-edited Ancient Greek source edition is prepared as a
 checksum-linked line table. Both translations are now structurally aligned to
-that edition at book level under explicit paratext rules. Butler Books 1–9
+that edition at book level under explicit paratext rules. Butler Books 1–10
 also have unreviewed, explicitly analysis-excluded candidate queues for finer
 alignment and checksum-linked pending human-review worklists. No reviewed
 source-line-to-translation alignment or lexical residual analysis is
@@ -441,9 +462,9 @@ but it cannot create an imported artifact until a human worksheet is complete.
 
 - Lexical comparative claims still need an explicit, reviewable finer alignment
   between the prepared Greek `book.line` rows and Butler translation tokens.
-  The Butler Books 1–9 worklists still need human decisions and
+  The Butler Books 1–10 worklists still need human decisions and
   adjudication; the validated import gate is prepared but has no completed
-  decisions to import. Books 10-24 still need candidate queues and review.
+  decisions to import. Books 11–24 still need candidate queues and review.
 - Pope likewise needs a finer reviewed Greek-line-to-translation-token
   alignment before lexical comparative claims.
 - The English translation rights status is recorded for the United States; use

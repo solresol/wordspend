@@ -16,8 +16,8 @@
   prepared as 15,687 checksum-linked `book.line` records.
 - Alignment status: Butler and Pope each have 24 checksum-linked translation
   book bodies and 24 structural alignments to the Greek source books. Finer
-  alignment remains pending for both. Butler Books 1–10 have 429 candidate
-  rows covering 5,687 Greek lines and 53,026 translation tokens, but all rows
+  alignment remains pending for both. Butler Books 1–10 have 477 candidate
+  rows covering 6,266 Greek lines and 58,544 translation tokens, but all rows
   are machine-proposed, pending human review, and excluded from analysis.
   Checksum-linked worklists are prepared with blank review fields and zero
   completed decisions. A completed-review import gate is ready, but no reviewed

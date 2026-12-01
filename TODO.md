@@ -134,6 +134,13 @@ still the evidence bottleneck. A run should not consist solely of extending
 another blank book queue; prioritize usable evidence or tooling and report
 when human input is required.
 
+Readiness checked on 2026-12-02: Books 1–10 contain 477 candidates covering
+6,266 Greek lines and 58,544 target tokens; all 477 review rows remain blank.
+The current inventory and status summaries now match those verified manifests.
+The next evidence-producing action is human completion of the 54 Book 1 review
+rows, then validated import and adjudication (see `docs/database-pipeline.md`).
+No alignment TODO is completed by this documentation reconciliation.
+
 - [ ] Verify historical translation/edition dates against primary bibliographic
   sources and record their citations. Pope's provider-transcribed edition year
   is recorded; Butler's archived production credit identifies its 1898
